@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/calc_background"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <!-- Display -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="bottom|end"
+        android:orientation="vertical"
+        android:paddingBottom="32dp">
+
+        <TextView
+            android:id="@+id/tvExpression"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:maxLines="2"
+            android:textColor="@color/text_color_secondary"
+            android:textSize="32sp" />
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:textColor="@color/text_color_primary"
+            android:textSize="80sp"
+            android:text="0" />
+    </LinearLayout>
+
+    <!-- Scientific Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="8dp"
+        android:orientation="horizontal">
+        <Button style="@style/CalcButtonScientific" android:text="sin" android:id="@+id/btnSin" />
+        <Button style="@style/CalcButtonScientific" android:text="cos" android:id="@+id/btnCos" />
+        <Button style="@style/CalcButtonScientific" android:text="tan" android:id="@+id/btnTan" />
+        <Button style="@style/CalcButtonScientific" android:text="log" android:id="@+id/btnLog" />
+        <Button style="@style/CalcButtonScientific" android:text="√" android:id="@+id/btnSqrt" />
+    </LinearLayout>
+
+    <!-- Main Grid -->
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="0,1,2,3">
+
+        <TableRow android:layout_height="85dp" android:layout_width="match_parent" android:layout_marginBottom="4dp">
+            <Button style="@style/CalcButtonSpecial" android:text="AC" android:id="@+id/btnAc" />
+            <Button style="@style/CalcButtonSpecial" android:text="(" android:id="@+id/btnOpenPar" />
+            <Button style="@style/CalcButtonSpecial" android:text=")" android:id="@+id/btnClosePar" />
+            <Button style="@style/CalcButtonOperator" android:text="÷" android:id="@+id/btnDiv" />
+        </TableRow>
+
+        <TableRow android:layout_height="85dp" android:layout_width="match_parent" android:layout_marginBottom="4dp">
+            <Button style="@style/CalcButtonNumber" android:text="7" android:id="@+id/btn7" />
+            <Button style="@style/CalcButtonNumber" android:text="8" android:id="@+id/btn8" />
+            <Button style="@style/CalcButtonNumber" android:text="9" android:id="@+id/btn9" />
+            <Button style="@style/CalcButtonOperator" android:text="×" android:id="@+id/btnMul" />
+        </TableRow>
+
+        <TableRow android:layout_height="85dp" android:layout_width="match_parent" android:layout_marginBottom="4dp">
+            <Button style="@style/CalcButtonNumber" android:text="4" android:id="@+id/btn4" />
+            <Button style="@style/CalcButtonNumber" android:text="5" android:id="@+id/btn5" />
+            <Button style="@style/CalcButtonNumber" android:text="6" android:id="@+id/btn6" />
+            <Button style="@style/CalcButtonOperator" android:text="-" android:id="@+id/btnSub" />
+        </TableRow>
+
+        <TableRow android:layout_height="85dp" android:layout_width="match_parent" android:layout_marginBottom="4dp">
+            <Button style="@style/CalcButtonNumber" android:text="1" android:id="@+id/btn1" />
+            <Button style="@style/CalcButtonNumber" android:text="2" android:id="@+id/btn2" />
+            <Button style="@style/CalcButtonNumber" android:text="3" android:id="@+id/btn3" />
+            <Button style="@style/CalcButtonOperator" android:text="+" android:id="@+id/btnAdd" />
+        </TableRow>
+
+        <TableRow android:layout_height="85dp" android:layout_width="match_parent" android:layout_marginBottom="4dp">
+            <Button style="@style/CalcButtonNumber" android:text="0" android:id="@+id/btn0" />
+            <Button style="@style/CalcButtonNumber" android:text="." android:id="@+id/btnDot" />
+            <Button style="@style/CalcButtonSpecial" android:text="DEL" android:id="@+id/btnDel" />
+            <Button style="@style/CalcButtonEqual" android:text="=" android:id="@+id/btnEqual" />
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
